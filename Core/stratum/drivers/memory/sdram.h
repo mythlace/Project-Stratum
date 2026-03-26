@@ -1,7 +1,7 @@
 /**
- * @file stratum_init.h
+ * @file sdram_test.h
  *
- * @date Mar 16, 2026
+ * @date Mar 6, 2026
  * @author mdev 
  */
 
@@ -11,9 +11,7 @@
  extern "C" {
 #endif
 
-#include "stratum_defs.h"
-
-stratum_status_t stratum_init(void);
+void sdram_init(void);
 
 #ifdef __cplusplus
 }

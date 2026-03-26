@@ -57,6 +57,8 @@ void Error_Handler(void);
 /* USER CODE END EFP */
 
 /* Private defines -----------------------------------------------------------*/
+#define DSI_RESET_Pin GPIO_PIN_15
+#define DSI_RESET_GPIO_Port GPIOJ
 
 /* USER CODE BEGIN Private defines */
 

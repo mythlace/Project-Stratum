@@ -1,18 +1,17 @@
 /**
- * @file stratum_conf.h
+ * @file display.h
  *
- * @date Mar 6, 2026
+ * @date Mar 26, 2026
  * @author mdev 
  */
+
 
 #pragma once
 #ifdef __cplusplus
  extern "C" {
 #endif
 
-
-
-
+void display_init(void);
 
 #ifdef __cplusplus
 }

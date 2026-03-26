@@ -7,11 +7,11 @@
 
 #include <stdio.h>
 #include <string.h>
-#include "platform/platform_conf.h"
 #include "console_uart.h"
 #include "main.h"
 
 
+#define CONSOLE_UART_HANDLE		huart1
 /** @brief Handle of UART in use */
 extern UART_HandleTypeDef 		CONSOLE_UART_HANDLE;
 
